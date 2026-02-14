@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AppointmentDto",
+  "type": "object",
+  "required": [ "patientName", "appointmentDate", "status" ],
+  "properties": {
+    "appointmentId": { "type": "integer" },
+    "patientName": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "appointmentDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "type": "string",
+      "enum": [ "Completed", "No-Show", "Cancelled" ]
+    }
+  }
+}
